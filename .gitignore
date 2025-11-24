@@ -1,0 +1,37 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# PyCharm project files
+.idea/
+
+# VSCode (ако някой ползва)
+.vscode/
+
+# Mac specific files
+.DS_Store
+
+# Database files
+*.sqlite3
+
+# Environment variables / Secrets
+.env
+
+# Logs
+*.log
+
+# ZIP / архиви
+*.zip
+
+# Pytest / test cache
+.pytest_cache/
+*.cover
+.coverage
+
+
